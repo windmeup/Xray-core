@@ -29,7 +29,7 @@ endif
 .PHONY: clean build
 
 build:
-	go build -o $(OUTPUT) $(PARAMS) $(MAIN)
+	go build -o ./dist/$(OUTPUT) $(PARAMS) $(MAIN)
 	$(ADDITION)
 
 clean:
